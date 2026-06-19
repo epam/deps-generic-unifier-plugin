@@ -28,7 +28,7 @@ click==8.1.8
 colorclass==2.2.2
 compressed-rtf==1.0.7
 confluent-kafka==2.6.1
-cryptography==45.0.4
+cryptography==48.0.1
 cssutils==2.11.1
 currency-symbols==2.0.4
 dependency-injector==4.48.1
